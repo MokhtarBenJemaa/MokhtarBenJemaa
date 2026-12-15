@@ -21,4 +21,4 @@ I connect AI to industrial systems: PLCs, machine vision and predictive maintena
 
 #### Contact
 
-[LinkedIn](https://www.linkedin.com/in/mokhtar-ben-jemaa-6b2293361/) · mokhtar.benjemaa@insat.ucar.tn
+[LinkedIn](https://www.linkedin.com/in/mokhtar-ben-jemaa-6b2293361/) · benjemaamokhtar2004@gmail.com
